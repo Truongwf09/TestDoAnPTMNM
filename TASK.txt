@@ -1,0 +1,15 @@
+Nguyễn Hồng Quốc Trường DH52201679 D22_TH02:
+-Làm phần quản lý gồm thêm xoá sửa pizza 
+-Thêm xoá sửa mã giảm giá , xem biểu đồ có thể lọc theo năm và theo tháng(Dashboar)
+-Xử lý đơn hàng , xem tổng hoá đơn , phân biệt 3 loại : chờ xử lý , giao , hoàn tất
+đơn hàng ,thêm xoá sửa coupon
+Hoàng Đặng Diệp Lân DH52200975 D22_TH02:
+-Làm trang đăng nhập đăng ký kiểm tra quyền(admin , user) 
+-Đơn hàng 
+-Địa chỉ
+-Phần wwroot
+Võ Phương Anh DH52200344 D22_TH02:
+-Giỏ hàng
+-Home
+-Payment
+-Phần share +layout 
